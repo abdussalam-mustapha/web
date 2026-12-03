@@ -10,7 +10,7 @@ export default function Page() {
     <>
       <Hub
         title="Engineering"
-        intro="I build products end to end. Right now that is Port66, where I am CTO. Before it came frontend and fullstack roles across fintech, restaurant software and Web3."
+        intro="I build products end to end. Right now that is Port66, where I work in engineering. Before it came frontend and fullstack roles across fintech, restaurant software and Web3."
         notes={[
           { t: "Port66", tag: "Flagship", m: "The luxury collectibles marketplace I lead, with on-chain pools.", h: "/work/port66", c: "--accent", r: -2, go: "Case study" },
           { t: "Roles", tag: "History", m: "Nine teams, from Thrifto to LZJ Esoleen to Andersen Consulting.", h: "/work", c: "--c1", r: 1.5, go: "See the roles" },

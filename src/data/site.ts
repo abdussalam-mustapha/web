@@ -4,7 +4,7 @@ import type { Logo } from "./types";
 
 /** Reading order of the main chapters (the "Next chapter" note follows this). */
 export const CHAPTERS: Chapter[] = [
-  { id: "engineering", title: "Engineering", tag: "Build", blurb: "From the first lines of code to CTO.", c: "--accent" },
+  { id: "engineering", title: "Engineering", tag: "Build", blurb: "From the first lines of code to engineering at Port66.", c: "--accent" },
   { id: "content", title: "Content", tag: "Share", blurb: "What I write, save and put out online.", c: "--c4" },
   { id: "community", title: "Community", tag: "Grow", blurb: "The people I have helped bring together.", c: "--c2" },
   { id: "teaching", title: "Teaching", tag: "Impact", blurb: "Opening up STEM and engineering to younger learners.", c: "--c3" },

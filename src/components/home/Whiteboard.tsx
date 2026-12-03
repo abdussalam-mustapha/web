@@ -275,7 +275,7 @@ export function Whiteboard() {
               <div className="it ic2" style={v({ "--r": "2.5deg", "--d": "1.1s" })}>
                 <span className="mg" style={v({ "--mc": "#f4a261", left: "calc(50% - 15px)", top: "-10px" })} />
                 <b>Currently</b>
-                <p>CTO at Port66, building a marketplace for authenticated luxury collectibles.</p>
+                <p>Engineering at Port66, building a marketplace for authenticated luxury collectibles.</p>
               </div>
               <div className="it stub" style={v({ "--r": "-7deg", "--d": "1.4s" })}>
                 <span className="mg" style={v({ "--mc": "#7b2cbf", left: "calc(50% - 15px)", top: "-10px" })} />

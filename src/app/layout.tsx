@@ -14,7 +14,7 @@ const caveat = Caveat({ variable: "--font-caveat", subsets: ["latin"], weight: [
 
 export const metadata: Metadata = {
   title: { default: "Mustapha", template: "%s | Mustapha" },
-  description: "Mustapha is CTO of Port66, a full-stack and smart contract engineer, and a tech educator.",
+  description: "Mustapha works in engineering at Port66: a full-stack and smart contract engineer, and a tech educator.",
 };
 
 export const viewport: Viewport = {

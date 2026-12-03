@@ -18,7 +18,7 @@ export default function Home() {
         <Board
           strings
           notes={[
-            { k: "eng", story: 0, nudge: true, t: "Engineering", tag: "Build", m: "CTO at Port66. Frontend, backend and smart contracts, from the first sketch to production.", h: "/engineering", c: "--accent", r: -2, go: "Unfold the story" },
+            { k: "eng", story: 0, nudge: true, t: "Engineering", tag: "Build", m: "Engineering at Port66. Frontend, backend and smart contracts, from the first sketch to production.", h: "/engineering", c: "--accent", r: -2, go: "Unfold the story" },
             { k: "con", story: 1, t: "Content", tag: "Share", m: "Writing, bookmarks and the things I put out online. Ideas worth passing on.", h: "/content", c: "--c4", r: 1.5, go: "Unfold the story" },
             { k: "com", story: 2, t: "Community", tag: "Grow", m: "I built and led a community of hundreds at TechGen Africa, and I have served in OSSGuild and GDSC.", h: "/community", c: "--c2", r: -1, go: "Unfold the story" },
             { k: "tea", story: 3, t: "Teaching", tag: "Impact", m: "STEMTisha FutureCoders: opening up STEM and engineering to younger learners.", h: "/teaching", c: "--c3", r: 2, go: "Unfold the story" },
@@ -43,7 +43,7 @@ export default function Home() {
         <Board
           small
           notes={[
-            { t: "CTO", m: "at Port66, leading the frontend, backend and smart contracts.", c: "--accent", r: -2, mini: true, big: true, txt: true },
+            { t: "Engineering", m: "at Port66, across the frontend, backend and smart contracts.", c: "--accent", r: -2, mini: true, big: true, txt: true },
             { t: "First Class", m: "B.Sc. Computer Science, University of Ilorin.", c: "--c4", r: 1.5, mini: true, big: true, txt: true },
             { t: "Runner-up", m: "National Olympiad.", c: "--c2", r: -1, mini: true, big: true, txt: true },
             { t: "Tech Lead", m: "Technical Lead at OSSGuild.", c: "--c3", r: 2, mini: true, big: true, txt: true },

@@ -4,7 +4,7 @@ type RoleInput = Omit<Role, "c" | "p">;
 
 const RAW: RoleInput[] = [
   {
-    t: "Port66", tag: "CTO", d: "Now", tech: ["Next.js", "Solana", "Smart contracts"],
+    t: "Port66", tag: "Engineering", d: "Now", tech: ["Next.js", "Solana", "Smart contracts"],
     m: "I lead engineering across the frontend, backend and smart contracts for a luxury collectibles marketplace with on-chain pools.",
     list: [
       "I lead engineering across the whole stack: the frontend, the backend and the smart contracts.",

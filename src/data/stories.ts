@@ -3,13 +3,13 @@ import type { Story } from "./types";
 /** The seven landing-page stories (story sheets). Order matters: notes reference them by index. */
 export const STORIES: Story[] = [
   {
-    tag: "Build", t: "From intern to CTO", c: "#ffe66d", p: "#e63946",
+    tag: "Build", t: "From intern to engineering at Port66", c: "#ffe66d", p: "#e63946",
     photo: "Add a screenshot of something you built",
     img: "/port66/port66-hero-square.jpg", imgAlt: "The Port66 collectors marketplace",
     body: [
       "My first role in tech was an internship at TechGen Africa in 2022, and I have kept building ever since.",
       "Frontend and fullstack roles across fintech, restaurant software and Web3 taught me how products behave in the real world, and leading two developers at GetBlack taught me how to build with other people.",
-      "Today I am CTO at Port66, where I lead the frontend, backend and smart contracts.",
+      "Today I work in engineering at Port66, on the frontend, backend and smart contracts.",
     ],
     h: "/engineering", go: "Open the engineering stories",
   },
