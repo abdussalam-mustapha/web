@@ -23,7 +23,7 @@ export default function Page() {
         <p className="lab"><span>Case study</span><span>Port66</span></p>
         <h2>Port66</h2>
         <p>A marketplace for authenticated luxury fashion, watches and collectibles. Collectors follow each other, and real pieces are tied to on-chain pools.</p>
-        <Row label="Role"><p>Engineering at Port66. I worked on the frontend, backend and smart contracts, and make the architecture decisions.</p></Row>
+        <Row label="Role"><p>Engineering at Port66. I worked on the frontend, backend and smart contracts, and contribute to the architecture.</p></Row>
         <Row label="Problem"><p>Luxury resale runs on trust. Buyers need proof a piece is real and a record of where it has been.</p></Row>
         <Row label="The product">
           <p>

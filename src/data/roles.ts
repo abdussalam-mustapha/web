@@ -5,9 +5,9 @@ type RoleInput = Omit<Role, "c" | "p">;
 const RAW: RoleInput[] = [
   {
     t: "Port66", tag: "Engineering", d: "Now", tech: ["Next.js", "Solana", "Smart contracts"],
-    m: "I lead engineering across the frontend, backend and smart contracts for a luxury collectibles marketplace with on-chain pools.",
+    m: "I work on the frontend, backend and smart contracts for a luxury collectibles marketplace with on-chain pools.",
     list: [
-      "I lead engineering across the whole stack: the frontend, the backend and the smart contracts.",
+      "I work across the whole stack: the frontend, the backend and the smart contracts.",
       "The marketplace sells authenticated luxury fashion, watches and collectibles, with a collector network and a seller dashboard.",
       "Real-world asset pools are tied to one physical piece each and recorded on Solana, with direct USDC purchases.",
     ],
